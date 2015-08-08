@@ -20,3 +20,31 @@ msg | Message to be sent.
 
 All parameter and key names are case sensitive, use all lower case for all key names
 
+#### Post Body and Querystring examples
+
+**xml**
+
+    <?xml version="1.0"?>
+    <smoMt>
+        <apikey>[apikey]</apikey>
+        <shortcode>[short code]</shortcode>
+        <key>[keyword]</key>
+        <mobile>[mobile number]</mobile>
+        <carrier>[carrier code]</carrier>
+        <msg>[This is where the message goes]</msg>
+    </smoMt>
+
+**json**
+
+    {
+        "apikey":"[apikey]",
+        "shortcode":"[shotcode]",
+        "key":"key",
+        "mobile":"[mobile number]",
+        "carrier":"[carrier code]",
+        "msg":"[This is where the message goes ]"
+    }
+
+**querystring**
+
+`?apikey=[apikey]&mobile=[mobile number]&carrier=[carrier code]&shortcode=[shortcode]&key=[key]&msg=[This is where the message goes]`
