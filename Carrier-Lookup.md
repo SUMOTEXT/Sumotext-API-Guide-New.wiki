@@ -1,5 +1,3 @@
-# Carrier Lookup
-
 #### URL
     https://api.sumotext.com/api/sumolookup/lookup
 
