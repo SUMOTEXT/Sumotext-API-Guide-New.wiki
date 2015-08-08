@@ -48,3 +48,39 @@ All parameter and key names are case sensitive, use all lower case for all key n
 **querystring**
 
 `?apikey=[apikey]&mobile=[mobile number]&carrier=[carrier code]&shortcode=[shortcode]&key=[key]&msg=[This is where the message goes]`
+
+#### Http POST return
+
+Each post will return the SUMOTEXT ID for that MT and an Error Object.
+
+**json**
+
+    {
+        "sumoId":"8CB2C254-90DD-45C3-A60F-0FA55D1B9C40",
+        "Err":
+            {
+                "ErrNum":0,
+                "ErrMessage":""
+            }
+    }
+
+**xml**
+
+    <smoPostReturn xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/SumotextApi">
+        <sumoId>8CE1AB33-5484-4270-B646-B235A28C7483</sumoId>
+            <Err>			
+                <ErrNum>0</ErrNum>
+                <ErrMessage></ErrMessage>
+            </Err>
+    </smoPostReturn>
+
+The Error object will report No Error when a post is successful. The Following Errors are currently coded for, others may be added
+
+ErrNum | ErrMessage
+---- | ----
+9 | The Carrier for this Mobile Number [mobile] was not supplied in post.
+26 | The Current Account [account] is not Active.
+27 | The Mobile Number [mobile] is not Opted In.
+28 | The ip address [ip] could not be found for this Api Key
+128 | The current Api Key [apikey] does not have permission to Send an MT
+258 | The current Api Key [apikey] does not exist
