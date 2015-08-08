@@ -11,6 +11,7 @@ mobile | The mobile number you are trying to lookup carrier for.
 #### Post Body and Querystring examples
 
 **json**
+
     {
         "apikey":"[apikey]",
         "mobile":"[mobile]"
@@ -25,7 +26,7 @@ mobile | The mobile number you are trying to lookup carrier for.
 
 **querystring**
 
-`?apikey=[apikey]&mobile=[mobile]'
+`?apikey=[apikey]&mobile=[mobile]`
 
 #### Http POST return
 
