@@ -6,3 +6,4 @@
 
 [**Carrier Lookup**](https://github.com/SUMOTEXT/Sumotext-API-Guide-New/wiki/Carrier-Lookup)
 
+[**Delivery Reports**](https://github.com/SUMOTEXT/Sumotext-API-Guide-New/wiki/Delivery-Reports)
